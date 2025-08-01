@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.div{
+    padding: 5rem;
+    min-height: 100vh;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+}
+
+nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -50px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    padding-left: 0px;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    width: max-content;
+}
+
+nav ul li{
+    margin: 1rem;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.main-logo{
+    height: 100px;
+    margin-bottom: 10px;   
+}
+
+.hero-section{
+    width: 100%;
+    display: flex;
+
+}
+.hero-description{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: #000;
+}
+.hero-description-main-heading{
+    font-size: 4rem;
+    
+}
+.hero-description-para-1{
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+.hero-description-discover{
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+.hero-description-items{
+    font-size: 01rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.hero-description-items span{
+    font-size: 1.3rem;
+    font-weight: 100;
+}
+.hero-description-items a{
+    text-decoration: none;
+    color: inherit;
+}
+.hero-img-container{
+    width: 60%;
+    height: max-content;
+}
+.hero-img-container img{
+    width: 80%;
+    height: 500px;
+    box-shadow: 10px 10px 30px #717171;
+    border-radius: 12px;
+    margin-top: -1rem;
+    margin-left: 3rem;
+}
+
+.training-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+}
+.training-cards-container{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    
+}
+.training-card{    
+    width: 30%;
+    height: 400px;
+    position: relative;
+    border-radius: 16px;
+}
+.training-card img{
+    height: 100%;
+    width: 100%;
+    border-radius: 1rem;
+}
+.description-wrapper{
+    background-color: red;
+    position: absolute;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    z-index: 10;
+}
+.training-description-container{
+    background-image: linear-gradient(to bottom,transparent,#2d2c2c);
+    line-height: 2px;
+    position: absolute;
+    bottom: 0px;
+    padding: 1rem;
+    color: #fff;
+    height: max-content;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.training-description-container h1{
+    font-size: 1.8rem;
+    font-weight: bold;
+    width: 70%;
+}
+.training-description-container p{
+    font-size: 0.8rem;
+    color: #e3e4e6;
+}
+.training-button-container{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.training-button-container button{
+    font-weight: bold;
+    width: 70%;
+}
+.duration-container{
+    display: flex;
+    flex-direction: column;
+    line-height: 1px;
+    margin-top: 16px;
+}
+.duration-container p{
+    color: #e3e4e6;
+}
+.duration-container h1{
+    font-size: 1rem;
+}
+.arrow-container{
+    background-color: #ffffff;
+    width: max-content;
+    height: max-content;
+    padding: 1rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateX(25px);
+}
+
+.Insights-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.insights-heading{
+    width: 40%;
+}
+.get-started-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.get-started-para{
+    font-size: 1rem;
+    font-weight: 400;
+    width: 60%;
+}
+.get-started-container button{
+    font-size: 0.5rem;
+    width: 100px;
+}
+.insights-image-container{
+    background-image: url("./assests/images/Add Poster.jpg");
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    object-fit: contain;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    
+}
+
+.bubble-text{
+    font-size: 1.4rem;
+}
+
+.bubble-container{
+    background-color: rgba(254, 254, 254, 0.25);
+    backdrop-filter: blur(10px);
+    height: 80%;
+    width: 300px;
+    margin: 5rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 3px solid rgba(254, 254, 254, 0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.users-div{
+    background-color: #fff;
+    position: absolute;
+    padding:10px 30px 10px 30px;
+    bottom: 0;
+    height: 50px;
+    width: 300px;
+    left: 30px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    
+}
+
+.users-div div{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-top: 16px;
+    position: absolute;
+}
+.div-1{
+    left: 10px;
+    background-image: url('./assests/images/users-1.jpg');
+    background-size: cover;
+}
+.div-2{
+    left: 40px;
+    background-image: url("./assests/images/user-2.jpg");
+    background-size: cover;
+
+}
+.div-3{
+    left: 70px;
+    background-image: url("./assests/images/users-3.jpg");
+    background-size: cover;
+}
+.users-div span{
+    align-self: flex-end;
+    position: absolute;
+    right: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+/* .users-div::after, .users-div::before{
+    content: "";
+    height: 2rem;
+    width: 2rem;
+    position: absolute;
+}
+
+.users-div::after{
+    background-color: transparent;
+    left: -44px;
+    top: 9px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    box-shadow: 20px 10px #3d3c3c;
+} */
+
+.video-section{
+    margin-bottom: 20px;
+}
+.video-container{
+    width: 100%;
+    height: 600px;
+    position: relative;
+}
+.video-container video{
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    object-fit: fill;
+}
+
+.info-container{
+    position: absolute;
+    bottom: 50px;
+    margin: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.info-logos{
+    height: 30px;
+    width: 100px;
+}
+
+.info-container-heading{
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.info-container-span{
+    color: #fff;
+    font-size: 1.4rem;
+    width: 70%;
+    letter-spacing: 5px;
+}
